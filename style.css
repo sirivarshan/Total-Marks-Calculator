@@ -1,0 +1,70 @@
+.marks_list {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#marks {
+    margin-left: 460px;
+    margin-bottom: 4px;
+    padding: 4px;
+}
+
+#PSC {
+    margin-bottom: 4px;
+    margin-left: 530px;
+    padding: 4px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+}
+
+#TE {
+    margin-bottom: 4px;
+    margin-left: 530px;
+    padding: 4px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+}
+
+#PIS {
+    margin-bottom: 4px;
+    margin-left: 530px;
+    padding: 4px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+}
+
+#ADD {
+    margin-bottom: 4px;
+    margin-left: 530px;
+    padding: 4px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+}
+
+#CLA {
+    margin-left: 530px;
+    margin-bottom: 4px;
+    padding: 4px;
+    border: 2px solid #000000;
+    border-radius: 4px;
+}
+
+#calculate {
+    margin-top: 20px;
+    margin-left: 560px;
+    border: 2px solid #000000;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#results {
+    margin-left: 580px;
+}
+
+#result {
+    margin-top: 20px;
+    margin-left: 530px;
+    border: 2px solid #000000;
+    margin-right: 550px;
+    padding-left: 20px;
+}
